@@ -1,4 +1,4 @@
-# Drone API Backend
+# model API Backend
 
 Standalone FastAPI backend for drone telemetry, alerts, missions, and media management.
 
